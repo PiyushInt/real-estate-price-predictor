@@ -76,16 +76,6 @@ real-estate-price-predictor/
    npm start
    ```
 
-## Resume Description Example
-
-> REAL ESTATE - PRICE PREDICTOR | Python  
-> • Built an interactive React-based web app integrated with a Flask RESTful API to predict real estate prices using ML regression models.  
-> • Implemented form validation, async API calls, and real-time prediction updates using JavaScript (ES6+).  
-> • Improved model performance and API response time by 30% through feature scaling and caching.  
-> • Deployed a Flask RESTful API backend to serve predictions to a web interface built with HTML, CSS, and JavaScript.  
-> • Conducted model evaluation (R² score, MAE) and implemented caching to enhance app performance.  
-> • Tools used: React, Flask, Pandas, NumPy, scikit-learn, HTML/CSS, JSON APIs.
-
 ## License
 
 This project is licensed under the MIT License.
